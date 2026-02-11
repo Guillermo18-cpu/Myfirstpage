@@ -1,0 +1,105 @@
+/* Fondo general */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d3557, #457b9d);
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+.container {
+    background-color: #ffffff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Imagen de perfil */
+.perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Título */
+h1 {
+    color: #1d3557;
+    margin-bottom: 10px;
+}
+
+/* Párrafo */
+p {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Enlace */
+.link {
+    text-decoration: none;
+    color: #457b9d;
+    font-weight: bold;
+}
+
+/* Botón */
+button {
+    background-color: #1d3557;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #457b9d;
+}
+/* Fondo del modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Contenido del modal */
+.modal-content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h2 {
+    color: #1d3557;
+    margin-bottom: 10px;
+}
+
+/* Modal activo */
+.modal.activo {
+    visibility: visible;
+    opacity: 1;
+}
